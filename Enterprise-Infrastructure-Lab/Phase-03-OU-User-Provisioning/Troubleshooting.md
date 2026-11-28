@@ -21,9 +21,14 @@
 - Domain: ducetech.test
 - Date: November 27, 2026
 
+
 ### Reported Issue
 
 The domain controller failed to power on following the creation of a predeployment snapshot.
+
+The following screenshot documents the snapshot configuration before the virtual machine startup failure.
+
+![Predeployment Snapshot Configuration](../Screenshots/18-Phase03-PreDeployment-Snapshot.png)
 
 ### Error Message
 
@@ -119,9 +124,6 @@ Core domain controller services were operational, allowing Phase 03 implementati
 
 VMware Workstation reported that ownership of DT-DC01 could not be obtained during recovery of the virtual disk dependency failure.
 
-The following screenshot documents the snapshot configuration before the virtual machine startup failure.
-
-![Predeployment Snapshot Configuration](../Screenshots/18-Phase03-PreDeployment-Snapshot.png)
 
 ### Error Message
 

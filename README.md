@@ -30,6 +30,27 @@ All work is performed in independent lab or training environments and is not rep
 | 🔐 Security Operations | Windows event analysis, network investigation, and SOC lab development | [View SOC Roadmap](#-04--security-operations--soc-home-lab) |
 ---
 
+
+## ⭐ Featured Enterprise IT Projects
+
+Explore my hands-on infrastructure, identity management, automation, and troubleshooting projects.
+
+| Project | Technologies | Key Accomplishment |
+|---|---|---|
+| [Windows Server & Active Directory](Enterprise-Infrastructure-Lab/Phase-01-Server-AD-DNS/README.md) | Windows Server 2025, AD DS, DNS, VMware | Deployed and validated a functional enterprise domain controller |
+| [Windows 11 Domain Integration](Enterprise-Infrastructure-Lab/Phase-02-Workstation-Domain-Join/README.md) | Windows 11, Active Directory, DNS | Joined a workstation to the domain and verified centralized authentication |
+| [Automated Employee Provisioning](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/README.md) | PowerShell, CSV, ADUC, Active Directory | Provisioned 50 employee accounts across five departments, including 47 automated creations |
+| [Infrastructure Incident Recovery](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Troubleshooting.md) | VMware, PowerShell, DCDiag | Repaired a corrupted virtual disk and restored domain controller functionality |
+
+### Automation Showcase
+
+- [PowerShell Employee Provisioning Script](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Scripts/New-Employees.ps1)
+- [Employee Provisioning Dataset](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Scripts/Employees.csv)
+- [PowerShell Administrative Reference](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/PowerShell-Commands.md)
+
+---
+
+
 # 🖥️ 01 — Enterprise IT Support
 
 ### Windows Administration | Troubleshooting | Desktop Support

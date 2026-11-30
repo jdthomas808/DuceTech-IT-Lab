@@ -41,12 +41,18 @@ Explore my hands-on infrastructure, identity management, automation, and trouble
 | [Windows 11 Domain Integration](Enterprise-Infrastructure-Lab/Phase-02-Workstation-Domain-Join/README.md) | Windows 11, Active Directory, DNS | Joined a workstation to the domain and verified centralized authentication |
 | [Automated Employee Provisioning](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/README.md) | PowerShell, CSV, ADUC, Active Directory | Provisioned 50 employee accounts across five departments, including 47 automated creations |
 | [Infrastructure Incident Recovery](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Troubleshooting.md) | VMware, PowerShell, DCDiag | Repaired a corrupted virtual disk and restored domain controller functionality |
+| [Enterprise Access Management](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/README.md) | Active Directory, AGDLP, NTFS, SMB | Implemented departmental resource authorization for 50 employee accounts |
+| [Security Configuration Troubleshooting](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Troubleshooting.md) | PowerShell, Security Groups, Access Tokens | Corrected five group scope misconfigurations and verified representative resource access |
+
 
 ### Automation Showcase
 
 - [PowerShell Employee Provisioning Script](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Scripts/New-Employees.ps1)
 - [Employee Provisioning Dataset](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Scripts/Employees.csv)
 - [PowerShell Administrative Reference](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/PowerShell-Commands.md)
+- [Departmental Group Membership & AGDLP Automation](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Scripts/Set-DepartmentGroupMembership.ps1)
+- [Departmental NTFS & SMB Deployment Automation](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Scripts/New-DepartmentShares.ps1)
+- [Security Group & Permissions Command Reference](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/PowerShell-Commands.md)
 
 ---
 
@@ -191,8 +197,8 @@ The environment is being developed to support 50 employee accounts, centralized 
 | 01 | Windows Server, Active Directory & DNS Deployment | ✅ Complete |
 | 02 | Windows 11 Domain Integration | ✅ Complete |
 | 03 | Organizational Units & Employee Account Provisioning | ✅ Complete |
-| 04 | Security Groups & Access Management | ⏳ Next |
-| 05 | DHCP Deployment & Administration | ⏳ Planned |
+| 04 | Security Groups & Access Management | ✅ Complete |
+| 05 | DHCP Deployment & Administration | ⏳ Next |
 | 06 | Group Policy Management | ⏳ Planned |
 | 07 | PowerShell Administration & Automation | ⏳ Planned |
 | 08 | Enterprise IT Troubleshooting Scenarios | ⏳ Planned |
@@ -285,6 +291,81 @@ Designed and implemented a structured Active Directory environment supporting 50
 - [PowerShell Commands and Administrative Reference](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/PowerShell-Commands.md)
 - [Employee CSV Dataset](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Scripts/Employees.csv)
 - [PowerShell Provisioning Script](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Scripts/New-Employees.ps1)
+
+  
+### Phase 04 — Security Groups & Resource Authorization
+
+**Status:** Completed
+
+Implemented an enterprise-style role-based access control environment using Active Directory security groups, AGDLP group nesting, NTFS permissions, and SMB network shares.
+
+**Key Accomplishments:**
+
+- Established dedicated Global and Domain Local security group organizational units.
+- Configured and verified ten departmental security groups.
+- Identified and corrected five security group scope misconfigurations.
+- Automated departmental group membership assignments for 50 employee accounts.
+- Implemented five AGDLP group nesting relationships.
+- Created five secured departmental filesystem folders.
+- Configured and verified 15 explicit NTFS permission entries.
+- Deployed five SMB network shares with access-based enumeration.
+- Verified ten share-level permission entries.
+- Demonstrated authorized file creation and modification using a standard employee account.
+- Successfully blocked four unauthorized departmental access attempts.
+- Investigated and documented a local security token discrepancy.
+- Applied enterprise access approval and least-privilege principles.
+
+#### Implementation Results
+
+| Metric | Result |
+|---|---:|
+| Employee Group Assignments | 50 |
+| Global Security Groups | 5 |
+| Domain Local Security Groups | 5 |
+| Nested Group Relationships | 5 |
+| Departmental Network Shares | 5 |
+| NTFS Permission Entries | 15 |
+| SMB Permission Entries | 10 |
+| Expected Access Test Outcomes | 5/5 |
+
+#### AGDLP Architecture
+
+Accounts → Global Groups → Domain Local Groups → Permissions
+
+Departmental employee identities receive resource access through centralized security group membership rather than individual filesystem permission assignments.
+
+#### Implementation Evidence
+
+**Automated Departmental Group Membership**
+
+![Departmental Group Membership](Enterprise-Infrastructure-Lab/Screenshots/43-Employee-Group-Membership-Verification.png)
+
+**AGDLP Membership Verification**
+
+![Nested Security Group Membership](Enterprise-Infrastructure-Lab/Screenshots/45-Nested-Group-Membership-Verification.png)
+
+**Departmental SMB Deployment**
+
+![Departmental Network Shares](Enterprise-Infrastructure-Lab/Screenshots/52-Departmental-SMB-Share-Verification.png)
+
+**Authorized Resource Access**
+
+![Authorized IT Access](Enterprise-Infrastructure-Lab/Screenshots/55-Authorized-IT-Share-Access.png)
+
+**Unauthorized Resource Access Prevention**
+
+![Finance Access Denied](Enterprise-Infrastructure-Lab/Screenshots/56B-Unauthorized-Finance-Access.png)
+
+**Project Documentation:**
+
+- [Phase 04 Implementation](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/README.md)
+- [Troubleshooting and Incident Documentation](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Troubleshooting.md)
+- [PowerShell Command Reference](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/PowerShell-Commands.md)
+- [Departmental Group Membership Script](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Scripts/Set-DepartmentGroupMembership.ps1)
+- [Departmental Share Deployment Script](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Scripts/New-DepartmentShares.ps1)
+
+*Representative access testing was performed using one standard IT employee account. The local security token discrepancy remains documented for future investigation. Consolidated automation scripts have not been independently execution-tested.*
+
 
 
 ---
@@ -466,10 +547,15 @@ DuceTech-IT-Lab/
 │   │   ├── Troubleshooting.md
 │   │   ├── PowerShell-Commands.md
 │   │   └── Scripts/
-│   │       ├── Employees.csv
 │   │       └── New-Employees.ps1
+│   ├── Phase-04-Groups-Permissions/
+│   │   ├── README.md
+│   │   ├── Troubleshooting.md
+│   │   ├── PowerShell-Commands.md
+│   │   └── Scripts/
+│   │       ├── Set-DepartmentGroupMembership.ps1
+│   │       └── New-DepartmentShares.ps1
 │   └── Screenshots/
-
 │
 ├── Phase-01-Infrastructure/
 ├── Phase-02-Windows-Administration/

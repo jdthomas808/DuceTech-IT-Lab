@@ -433,6 +433,23 @@ Post-outage verification confirmed IPv4 connectivity
 and DNS resolution. Domain authentication and file-share
 access were not independently retested after recovery.
 
+## Command Execution Evidence
+
+| Verification | Screenshot |
+|---|---|
+| Original Workstation Identity | [View Evidence](../Screenshots/58A-PreDHCP-Workstation-Identity.png) |
+| Original Workstation IP Configuration | [View Evidence](../Screenshots/58B-PreDHCP-Workstation-IP-Configuration.png) |
+| Baseline Connectivity | [View Evidence](../Screenshots/58C-PreDHCP-Workstation-Connectivity.png) |
+| DHCP Installation | [View Evidence](../Screenshots/60-DHCP-PowerShell-Installation-Verification.png) |
+| DHCP Authorization | [View Evidence](../Screenshots/62-DHCP-Service-And-Authorization-Verification.png) |
+| Scope and Options | [View Evidence](../Screenshots/67-DHCP-Scope-And-Options-Verification.png) |
+| Reservation Verification | [View Evidence](../Screenshots/73-DHCP-PowerShell-Reservation-Verification.png) |
+| Release and Renewal | [View Evidence](../Screenshots/74A-DHCP-Client-Release-And-Renewal.png) |
+| DHCP Service Interruption | [View Evidence](../Screenshots/75-DHCP-Service-Outage-Simulation.png) |
+| APIPA Diagnostics | [View Evidence](../Screenshots/76B-DHCP-Client-APIPA-Diagnostics.png) |
+| Service Restoration | [View Evidence](../Screenshots/77-DHCP-Service-Restoration.png) |
+| Final Connectivity Verification | [View Evidence](../Screenshots/78C-PostRecovery-Connectivity-Verification.png) |
+
 ## Related Documentation
 
 - [Phase 05 Project Overview](README.md)

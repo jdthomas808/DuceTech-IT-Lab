@@ -43,6 +43,9 @@ Explore my hands-on infrastructure, identity management, automation, and trouble
 | [Infrastructure Incident Recovery](Enterprise-Infrastructure-Lab/Phase-03-OU-User-Provisioning/Troubleshooting.md) | VMware, PowerShell, DCDiag | Repaired a corrupted virtual disk and restored domain controller functionality |
 | [Enterprise Access Management](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/README.md) | Active Directory, AGDLP, NTFS, SMB | Implemented departmental resource authorization for 50 employee accounts |
 | [Security Configuration Troubleshooting](Enterprise-Infrastructure-Lab/Phase-04-Groups-Permissions/Troubleshooting.md) | PowerShell, Security Groups, Access Tokens | Corrected five group scope misconfigurations and verified representative resource access |
+| [DHCP Deployment & Network Administration](Enterprise-Infrastructure-Lab/Phase-05-DHCP/README.md) | Windows Server 2025, DHCP, DNS, TCP/IP | Deployed an active DHCP scope supporting 101 addresses and verified automatic workstation addressing and reservations |
+| [DHCP Outage & Network Recovery](Enterprise-Infrastructure-Lab/Phase-05-DHCP/Troubleshooting.md) | APIPA, PowerShell, Windows Network Diagnostics | Reproduced a DHCP service outage, diagnosed address assignment failure, and restored network connectivity with 0% packet loss |
+
 
 
 ### Automation Showcase
@@ -198,8 +201,8 @@ The environment is being developed to support 50 employee accounts, centralized 
 | 02 | Windows 11 Domain Integration | ✅ Complete |
 | 03 | Organizational Units & Employee Account Provisioning | ✅ Complete |
 | 04 | Security Groups & Access Management | ✅ Complete |
-| 05 | DHCP Deployment & Administration | ⏳ Next |
-| 06 | Group Policy Management | ⏳ Planned |
+| 05 | DHCP Deployment & Administration | ✅ Complete |
+| 06 | Group Policy Management | ⏳ Next |
 | 07 | PowerShell Administration & Automation | ⏳ Planned |
 | 08 | Enterprise IT Troubleshooting Scenarios | ⏳ Planned |
 | 09 | Portfolio Consolidation & Final Documentation | ⏳ Planned |
@@ -367,6 +370,77 @@ Departmental employee identities receive resource access through centralized sec
 *Representative access testing was performed using one standard IT employee account. The local security token discrepancy remains documented for future investigation. Consolidated automation scripts have not been independently execution-tested.*
 
 
+### Phase 05 — DHCP Deployment & Network Address Management
+
+**Status: Completed**
+
+Deployed and administered Dynamic Host Configuration Protocol (DHCP) within the DuceTech enterprise infrastructure environment to automate workstation network configuration and support future network expansion.
+
+#### Key Accomplishments
+
+- Installed the DHCP Server role on Windows Server 2025.
+- Authorized the DHCP server within Active Directory.
+- Created and activated an IPv4 scope supporting 101 addresses.
+- Configured automatic distribution of internal DNS settings.
+- Transitioned DT-WS01 from static to dynamic IP addressing.
+- Verified DHCP leases from both client and server perspectives.
+- Configured and tested a DHCP reservation.
+- Verified network connectivity, DNS resolution, and domain controller discovery following DHCP migration.
+- Reproduced a controlled DHCP service outage.
+- Diagnosed DHCP renewal failure and APIPA address assignment.
+- Restored DHCP services and verified workstation connectivity.
+- Documented administrative incidents, root cause analysis, and recovery procedures.
+
+#### Implementation Results
+
+| Metric | Result |
+|---|---|
+| DHCP Servers Deployed | 1 |
+| Active IPv4 Scopes | 1 |
+| Address Pool Capacity | 101 |
+| DHCP Address Range | 192.168.50.100–192.168.50.200 |
+| Lease Duration | 8 Days |
+| Workstations Migrated to DHCP | 1 |
+| Verified DHCP Reservations | 1 |
+| Controlled DHCP Outages Resolved | 1 |
+| Post-Recovery Packet Loss | 0% |
+
+#### Network Addressing Architecture
+
+The domain controller retains its static IP address of 192.168.50.10 while providing DHCP, DNS, Active Directory, and departmental file services.
+
+The domain-joined workstation receives its reserved address of 192.168.50.100 automatically through DHCP.
+
+#### Implementation Evidence
+
+**DHCP Scope and Options Verification**
+
+![DHCP Scope Configuration](Enterprise-Infrastructure-Lab/Screenshots/67-DHCP-Scope-And-Options-Verification.png)
+
+**Successful Workstation DHCP Assignment**
+
+![Workstation DHCP Lease](Enterprise-Infrastructure-Lab/Screenshots/69-Workstation-DHCP-Lease-Verification.png)
+
+**DHCP Reservation Verification**
+
+![DHCP Reservation](Enterprise-Infrastructure-Lab/Screenshots/73-DHCP-PowerShell-Reservation-Verification.png)
+
+**APIPA Troubleshooting**
+
+![APIPA Diagnostics](Enterprise-Infrastructure-Lab/Screenshots/76B-DHCP-Client-APIPA-Diagnostics.png)
+
+**Post-Recovery Connectivity Verification**
+
+![Network Recovery](Enterprise-Infrastructure-Lab/Screenshots/78C-PostRecovery-Connectivity-Verification.png)
+
+#### Project Documentation
+
+- [Phase 05 Implementation](Enterprise-Infrastructure-Lab/Phase-05-DHCP/README.md)
+- [Troubleshooting and Incident Documentation](Enterprise-Infrastructure-Lab/Phase-05-DHCP/Troubleshooting.md)
+- [PowerShell and Network Command Reference](Enterprise-Infrastructure-Lab/Phase-05-DHCP/PowerShell-Commands.md)
+
+Testing was conducted on one representative workstation within an isolated VMware network. Post-outage verification confirmed IPv4 connectivity and DNS resolution. DHCP failover and multi-subnet deployment were outside the scope of this phase.
+
 
 ---
 
@@ -504,7 +578,8 @@ Alongside the DuceTech lab, I use TryHackMe training environments to reinforce s
 | Desktop Support | Hardware/software troubleshooting, driver updates, workstation configuration |
 | Enterprise Infrastructure | AD DS, domain controllers, forest and domain deployment |
 | DNS Administration | Forward and reverse lookup zones, A records, PTR records, SRV records |
-| Networking | TCP/IP, static IPv4 addressing, DNS, VPN, wireless connectivity, mapped drives |
+| Networking | TCP/IP, static and dynamic IPv4 addressing, DNS, DHCP, VPN, wireless connectivity, mapped drives |
+| DHCP Administration | IPv4 scopes, lease management, reservations, DHCP options, APIPA troubleshooting, service restoration |
 | Windows Administration | PowerShell, Command Prompt, Event Viewer, NTFS permissions |
 | Infrastructure Diagnostics | DCDiag, nslookup, Resolve-DnsName, ipconfig |
 | Identity & Access | User provisioning, security groups, account administration, least privilege |
@@ -555,6 +630,10 @@ DuceTech-IT-Lab/
 │   │   └── Scripts/
 │   │       ├── Set-DepartmentGroupMembership.ps1
 │   │       └── New-DepartmentShares.ps1
+│   ├── Phase-05-DHCP/
+│   │   ├── README.md
+│   │   ├── Troubleshooting.md
+│   │   └── PowerShell-Commands.md
 │   └── Screenshots/
 │
 ├── Phase-01-Infrastructure/

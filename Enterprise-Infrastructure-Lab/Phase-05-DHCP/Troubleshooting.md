@@ -323,6 +323,36 @@ file-share access were not independently retested.
 
 ---
 
+## Troubleshooting Evidence
+
+### INC-008 — Successful Command Execution on Correct Workstation
+
+![Release and Renewal](../Screenshots/74A-DHCP-Client-Release-And-Renewal.png)
+
+### DT-008 — DHCP Service Outage
+
+![Stopped DHCP Service](../Screenshots/75-DHCP-Service-Outage-Simulation.png)
+
+### DHCP Renewal Failure
+
+![Renewal Timeout](../Screenshots/76A-DHCP-Client-Renewal-Failure.png)
+
+### APIPA Address Assignment
+
+![APIPA Diagnostics](../Screenshots/76B-DHCP-Client-APIPA-Diagnostics.png)
+
+### DHCP Service Restoration
+
+![Service Restoration](../Screenshots/77-DHCP-Service-Restoration.png)
+
+### Client Recovery
+
+![Successful Renewal](../Screenshots/78A-DHCP-Client-Recovery.png)
+
+![Restored IP Configuration](../Screenshots/78B-PostRecovery-IP-Verification.png)
+
+![Restored Network and DNS Connectivity](../Screenshots/78C-PostRecovery-Connectivity-Verification.png)
+
 ## Incident Summary
 
 | Incident | Category | Resolution |

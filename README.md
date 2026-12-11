@@ -442,6 +442,23 @@ The domain-joined workstation receives its reserved address of 192.168.50.100 au
 Testing was conducted on one representative workstation within an isolated VMware network. Post-outage verification confirmed IPv4 connectivity and DNS resolution. DHCP failover and multi-subnet deployment were outside the scope of this phase.
 
 
+### Phase 06 — Group Policy Management
+
+Implemented and validated enterprise Group Policy configurations within Active Directory.
+
+- Department-specific Control Panel restrictions
+- User and computer policy targeting
+- Removable storage restrictions
+- Five-minute workstation inactivity policy
+- GPO troubleshooting, registry validation, and policy restoration
+- Host performance bottleneck investigation
+
+**Status:** Implementation and documentation complete; Help Desk scenarios pending.
+
+[View Phase 06 Documentation](Enterprise-Infrastructure-Lab/Phase-06-Group-Policy/README.md)
+
+
+
 ---
 
 # 🔐 04 — Security Operations & SOC Home Lab

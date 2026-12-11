@@ -709,7 +709,7 @@ Where outcomes are incomplete or evidence is unavailable, the documentation iden
 # 🎓 Certifications & Education
 
 - **CompTIA Security+ (SY0-701)** — Earned July 2026
-- **Google Cybersecurity Professional Certificate** — Completed August 2026
+- **Google Cybersecurity Professional Certificate** — Completed August 2025
 - **Computer Science (Information Systems) Coursework (92 Credit Hours Completed)** — Tuskegee University
 
 ---

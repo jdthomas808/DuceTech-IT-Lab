@@ -37,8 +37,8 @@ My approach emphasizes root cause analysis, reliable technical execution, securi
 |---|---|---|
 | Enterprise Infrastructure | Windows Server 2025, Active Directory, DNS, DHCP, GPO | [Explore Infrastructure](Enterprise-Infrastructure-Lab/) |
 | IT Support | Windows troubleshooting, printers, applications, networking, NTFS | [Explore IT Support](IT-Support/) |
-| Service Desk Operations | Incident triage, account support, deployment workflows, escalation | [Explore Service Desk](IT-Support/) |
-| Microsoft 365 Support | Test tenant, Outlook, email delivery and client troubleshooting | [Explore Microsoft 365](Microsoft-365-Support-Lab/Phase-07-Outlook-Support/) |
+| Service Desk Operations | Incident triage, account support, deployment workflows, escalation | [Explore Service Desk](IT-Support/ServiceDesk-Simulations/) |
+| Microsoft 365 Support | Outlook, email delivery and client troubleshooting | [Explore Microsoft 365](Microsoft-365-Support-Lab/Phase-07-Outlook-Support/) |
 | Cybersecurity | Windows event analysis and network investigation | [Explore SOC Portfolio](https://github.com/jdthomas808/DuceTech-SOC-Lab) |
 
 ## Featured Enterprise Infrastructure Projects
@@ -93,7 +93,7 @@ Also performed remote Active Directory password administration through RSAT.
 
 ### 07 — Microsoft 365 & Outlook Support
 
-Established a Microsoft 365 test tenant and validated Outlook web and desktop email functionality.
+Validated Outlook web and desktop email functionality using a dedicated test mailbox. Separate Microsoft 365 tenant sign-in practice is not presented as Exchange Online administration.
 
 Investigated email delivery issues, offline client behavior, Outbox messages, and synchronization concerns using structured troubleshooting and functional verification.
 
@@ -146,7 +146,7 @@ flowchart TD
 | Operating Systems | Windows 10/11, Windows Server 2025 |
 | Desktop Support | Hardware and software troubleshooting, printers, applications, remote support |
 | Identity & Access | Active Directory, ADUC, RSAT, account provisioning, security groups, Group Policy |
-| Microsoft 365 | Outlook, test tenant administration and email troubleshooting |
+| Microsoft 365 | Outlook configuration and email troubleshooting |
 | Networking | TCP/IP, DNS, DHCP, VPN troubleshooting concepts, APIPA |
 | Automation | PowerShell, CSV provisioning, Command Prompt, Robocopy |
 | Resource Security | NTFS permissions, SMB shares, AGDLP, least privilege |

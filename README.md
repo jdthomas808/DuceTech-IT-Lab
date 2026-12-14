@@ -39,7 +39,7 @@ My approach emphasizes root cause analysis, reliable technical execution, securi
 | IT Support | Windows troubleshooting, printers, applications, networking, NTFS | [Explore IT Support](IT-Support/) |
 | Service Desk Operations | Incident triage, account support, deployment workflows, escalation | [Explore Service Desk](IT-Support/ServiceDesk-Simulations/) |
 | Microsoft 365 Support | Outlook, email delivery and client troubleshooting | [Explore Microsoft 365](Microsoft-365-Support-Lab/Phase-07-Outlook-Support/) |
-| Cybersecurity | Windows event analysis and network investigation | [Explore SOC Portfolio](https://github.com/jdthomas808/DuceTech-SOC-Lab) |
+| Cybersecurity | Windows event analysis and network investigation | [Explore security foundations](Phase-03-Network-Security/) |
 
 ## Featured Enterprise Infrastructure Projects
 

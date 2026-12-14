@@ -99,7 +99,6 @@ The portfolio also includes separate hands-on Windows IT Support exercises and S
 ## Related Portfolio Work
 
 - [IT Support Portfolio](../)
-- [Network security foundations](../../Phase-03-Network-Security/)
 
 ---
 

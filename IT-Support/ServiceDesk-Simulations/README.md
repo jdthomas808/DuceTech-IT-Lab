@@ -3,7 +3,7 @@
 
 **Enterprise IT Support · Desktop Troubleshooting · Identity & Access Management**
 
-This section documents 11 independent service desk training scenarios covering common Tier 1 support and desktop operations requests.
+This section documents 10 independent service desk training scenarios covering common Tier 1 support and desktop operations requests.
 
 Case studies distinguish actions performed during a simulation from recommended resolution procedures or feedback provided afterward.
 
@@ -25,7 +25,6 @@ These exercises are **not production employment experience**.
 | [10](Ticket-10-WiFi-Connectivity.md) | Wi-Fi Connectivity | Wireless network troubleshooting |
 
 
-**Note:** Tickets 01 and 10 already have individual case studies. Their exact filenames need to be inserted as links. Verify the remaining filenames against the repository.
 
 ---
 
@@ -100,7 +99,7 @@ The portfolio also includes separate hands-on Windows IT Support exercises and S
 ## Related Portfolio Work
 
 - [IT Support Portfolio](../)
-- [DuceTech GitHub Repository](https://github.com/jdthomas808/DuceTech-SOC-Lab)
+- [DuceTech SOC Portfolio](https://github.com/jdthomas808/DuceTech-SOC-Lab)
 
 ---
 

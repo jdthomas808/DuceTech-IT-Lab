@@ -99,6 +99,15 @@ Investigated email delivery issues, offline client behavior, Outbox messages, an
 
 [View Project Documentation](Microsoft-365-Support-Lab/Phase-07-Outlook-Support/)
 
+### 08 — PowerShell Administration & Automation
+
+Developed and executed reusable PowerShell automation to audit 50 Active Directory employee accounts across five departments and export structured CSV reports.
+
+Performed account and permission auditing, Windows service recovery, workstation diagnostics, event log analysis, and VMware virtual disk recovery.
+
+- [Project Documentation](Enterprise-Infrastructure-Lab/Phase-08-PowerShell-Administration/)
+- [Employee Account Audit Script](Enterprise-Infrastructure-Lab/Phase-08-PowerShell-Administration/Scripts/Get-EmployeeAccountAudit.ps1)
+
 ## Enterprise Infrastructure Architecture
 
 ```mermaid

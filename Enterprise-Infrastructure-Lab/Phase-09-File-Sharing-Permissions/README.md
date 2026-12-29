@@ -85,6 +85,9 @@ The counts reflect James Carter's transfer from IT to Finance, not additional em
 
 | Capture | What it verifies |
 |---|---|
+| [94 — Read-only SMB access denied](../Screenshots/94-SMB-ReadOnly-Access-Denied.png) | IT directory listing succeeds but file creation is denied |
+| [95 — SMB write access restored](../Screenshots/95-SMB-Write-Access-Restored.png) | File creation, write and read succeed as the standard employee |
+| [96 — Department transfer verified](../Screenshots/96-Department-Transfer-Verification.png) | Finance file write/read succeeds; former IT share access is denied |
 | [97 — Manual Finance drive](../Screenshots/97-Finance-Mapped-Network-Drive.png) | File Explorer shows F: and the transfer test file |
 | [98 — Automated mapping](../Screenshots/98-GPO-Automated-Drive-Mapping.png) | F: present and file read after policy application; local group listing still stale |
 | [98A — Drive mapping configuration](../Screenshots/98A-GPO-Drive-Mapping-Configuration.png) | Initial mapping preference settings |
@@ -101,7 +104,7 @@ The counts reflect James Carter's transfer from IT to Finance, not additional em
 | [105B — Department shares](../Screenshots/105B-Departmental-Shares-Final-Validation.png) | All five SMB shares and local paths |
 | [106 — Workstation validation](../Screenshots/106-Workstation-Final-Validation.png) | Secure channel, network, DNS, TCP 445 and SYSVOL |
 
-The remaining scenario details and test results are recorded from the observed PowerShell session output in [Troubleshooting.md](Troubleshooting.md). Screenshots 93–96 and 104 were not available for publication; no links or substitute evidence have been fabricated. The published images are PNG conversions of the supplied captures.
+The remaining scenario details and test results are recorded from the observed PowerShell session output in [Troubleshooting.md](Troubleshooting.md). Screenshots 93 and 104 were not available for publication; no links or substitute evidence have been fabricated. The published images are PNG conversions of the supplied captures.
 
 ## Technologies and skills
 

@@ -33,7 +33,9 @@
 
 **Resolution:** Restored the existing domain-local group's SMB Change permission without modifying NTFS or granting broad access.
 
-**Verification:** As j.carter, Set-Content wrote "IT permissions successfully restored." to \\DT-DC01\IT\Permission-Test.txt and Get-Content returned the same text. A reboot was not required.
+**Verification:** As j.carter, New-Item successfully created Permission-Test.txt after the permission restoration. Set-Content wrote "IT permissions successfully restored." to \\DT-DC01\IT\Permission-Test.txt and Get-Content returned the same text. A reboot was not required.
+
+**Evidence:** [Read-only access denied](../Screenshots/94-SMB-ReadOnly-Access-Denied.png) and [write access restored](../Screenshots/95-SMB-Write-Access-Restored.png).
 
 **Status:** Closed — simulated incident resolved.
 
@@ -46,6 +48,8 @@
 **Resolution:** Removed GG-IT-Users and added GG-Finance-Users, preserving Domain Users. Finance access was granted through GG-Finance-Users → DL-Finance-Share-Modify. The existing Finance resource permissions were not loosened.
 
 **Verification:** IT path returned Access Denied/False; Finance file write/read succeeded using James-Transfer-Test.txt with the text "Finance access verified." A subsequent policy result still listed old IT groups in the local logon token despite server-side membership and resource access being correct. A complete sign-out and fresh sign-in refreshed the local security token to GG-Finance-Users and DL-Finance-Share-Modify. The mapped Finance drive remained accessible.
+
+**Evidence:** [Department transfer verification](../Screenshots/96-Department-Transfer-Verification.png).
 
 **Status:** Closed — role transition and access verified.
 

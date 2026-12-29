@@ -14,6 +14,7 @@ Windows Server 2025 and Windows 11 enterprise administration in an independent V
 | 06 | [Group Policy and endpoint security](Phase-06-Group-Policy/) |
 | 07 | [Microsoft 365 and Outlook support](../Microsoft-365-Support-Lab/Phase-07-Outlook-Support/) |
 | 08 | [PowerShell administration and automation](Phase-08-PowerShell-Administration/) |
+| 09 | [File sharing and permissions reinforcement](Phase-09-File-Sharing-Permissions/) |
 
 Each infrastructure phase contains implementation details, validation results and supporting evidence. [Screenshot archive](Screenshots/).
 

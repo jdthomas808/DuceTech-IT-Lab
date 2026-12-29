@@ -27,7 +27,7 @@ My approach emphasizes root cause analysis, reliable technical execution, securi
 | Departmental security groups | 10 |
 | Secured departmental network shares | 5 |
 | DHCP address pool capacity | 101 |
-| Custom Group Policy Objects | 3 |
+| Custom Group Policy Objects | 4 |
 | Hands-on IT support case studies | 6 |
 | Documented service desk scenarios | 10 |
 
@@ -107,6 +107,12 @@ Performed account and permission auditing, Windows service recovery, workstation
 
 - [Project Documentation](Enterprise-Infrastructure-Lab/Phase-08-PowerShell-Administration/)
 - [Employee Account Audit Script](Enterprise-Infrastructure-Lab/Phase-08-PowerShell-Administration/Scripts/Get-EmployeeAccountAudit.ps1)
+
+### 09 — File Sharing & Permissions Reinforcement
+
+Investigated SMB versus NTFS access, departmental transfers, Group Policy drive mapping, and excessive security group assignments. Restored network and domain trust after an unplanned lab outage and verified least-privilege resource access using a standard employee account.
+
+[View Project Documentation](Enterprise-Infrastructure-Lab/Phase-09-File-Sharing-Permissions/)
 
 ## Enterprise Infrastructure Architecture
 
